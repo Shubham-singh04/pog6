@@ -1,1 +1,2 @@
 hello from machine
+hello from local
